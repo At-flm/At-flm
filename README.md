@@ -1,16 +1,22 @@
-## Hi there 👋
+## A.t / software engineering & musician 👋
 
-<!--
-**At-flm/At-flm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 1-st year student at OmSTU, Software Engineering (TOP-IT).
+🔍 Looking for my first practical training — still building the fundamentals and want to apply them in a real project.
 
-Here are some ideas to get you started:
+## Stack
+C++ • Python • Godot • Git
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Products
+
+### 🎮 [Untitled Card Game](https://github.com/At-flm/UntitledCardGame)
+Godot prototype, card roguelike. 
+Done: main menu, settings, room-based level, battle scene, element mechanic, chest, forge.
+
+### 🧱 [Tetris C++](https://github.com/At-flm/tetris-cpp)
+Console Tetris: pieces, rotation, line clears, score.
+
+### 🏓 [Pong PyGame](https://github.com/At-flm/pong-pygame)
+Pong: ball, paddles, collisions, score.
+
+## Contacts
+Telegram: [@trogfut](https://t.me/trogfut) | Email: at.flm.tech@gmail.com
